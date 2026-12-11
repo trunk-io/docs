@@ -14,7 +14,7 @@ Teams start with whichever problem hurts more, then expand. Caseware cut merge t
 
 <summary>Want to see how it works? Have questions?</summary>
 
-[Schedule time here](https://calendly.com/trunk/demo) or email [support@trunk.io](mailto:support@trunk.io)
+[Schedule time here](https://savvycal.com/ventsi/trunk-demo?utm_source=docs&utm_medium=referral) or email [support@trunk.io](mailto:support@trunk.io)
 
 </details>
 
@@ -72,7 +72,7 @@ Without flaky test handling, a merge queue backs up every time a test becomes un
 
 Most teams schedule a 30-minute call before integrating. We help plan for security reviews, understand your CI architecture, and flag common gotchas.
 
-* [Schedule a call](https://calendly.com/trunk/demo) **← Recommended**
+* [Schedule a call](https://savvycal.com/ventsi/trunk-demo?utm_source=docs&utm_medium=referral) **← Recommended**
 
 Or explore on your own: [Create a Trunk account →](https://app.trunk.io/signup)
 
@@ -86,7 +86,7 @@ We set up a direct Slack Connect channel with our engineers for your team. Featu
 SOC 2 Type II certified. TLS/HSTS in transit, AES-256 at rest. AWS-hosted in U.S. data centers with private VPCs. MFA, least privilege, access logging. Regular vulnerability scans, annual third-party pen tests. 45-day test result retention. We don't access your source code, secrets, environment variables, or customer data. [Request SOC 2 report](mailto:security@trunk.io).
 
 {% hint style="info" %}
-**Want to see how it works? Have questions?** [**Schedule time here**](https://calendly.com/trunk/demo) **or email** [**support@trunk.io**](mailto:support@trunk.io)
+**Want to see how it works? Have questions?** [**Schedule time here**](https://savvycal.com/ventsi/trunk-demo?utm_source=docs&utm_medium=referral) **or email** [**support@trunk.io**](mailto:support@trunk.io)
 {% endhint %}
 
 #### Learn More
