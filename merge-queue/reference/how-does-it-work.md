@@ -38,4 +38,4 @@ Trunk Merge Queue works with any CI provider as long as you use GitHub for your 
 
 ### **Next steps**
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td></td><td>Talk to a developer</td><td></td><td><a href="https://calendly.com/trunk/demo">https://calendly.com/trunk/demo</a></td></tr><tr><td></td><td>Get started on your own</td><td></td><td><a href="../set-up-trunk-merge/">set-up-trunk-merge</a></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td></td><td>Talk to a developer</td><td></td><td><a href="https://savvycal.com/ventsi/trunk-demo?utm_source=docs&utm_medium=referral">https://savvycal.com/ventsi/trunk-demo?utm_source=docs&utm_medium=referral</a></td></tr><tr><td></td><td>Get started on your own</td><td></td><td><a href="../set-up-trunk-merge/">set-up-trunk-merge</a></td></tr></tbody></table>
